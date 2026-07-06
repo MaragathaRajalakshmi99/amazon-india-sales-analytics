@@ -1,0 +1,10 @@
+## How to Run
+
+1. Install dependencies: `pip install -r requirements.txt`
+2. Run notebooks in order: Phase 1 → 2 → 3 → 4
+3. Open `Amazon_India_sales_analytics.pbix` in Power BI Desktop
+4. Refresh data connections if prompted
+
+## Course
+
+GUVI Data Science Course — Capstone Project

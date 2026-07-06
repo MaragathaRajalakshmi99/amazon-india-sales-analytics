@@ -1,0 +1,13 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+*.pbix
+
+data/raw/
+
+data/cleaned/amazon_india_cleaned.csv
+data/powerbi_export/fact_transactions.csv
+data/powerbi_export/
